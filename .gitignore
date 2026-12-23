@@ -1,0 +1,31 @@
+# Numerical functions written by the two setup scripts
+/M_robot.m
+/C_robot.m
+/cijk_robot.m
+/g_robot.m
+/inverseDynamicsRobot.m
+/Y_robot_robust_full.m
+
+# MATLAB and Simulink editor autosaves and backups
+*.asv
+*.autosave
+*.m~
+*.slx~
+*.mdl~
+*.slx.r20[0-9][0-9][ab]
+*.mdl.r20[0-9][0-9][ab]
+
+# MATLAB crash reports
+matlab_crash_dump.*
+hs_err_pid*.log
+
+# Simulink caches and generated build directories
+*.slxc
+*.slddc
+slprj/
+_sfprj/
+sccprj/
+codegen/
+*_ert_rtw/
+*_grt_rtw/
+*_slrt_rtw/
